@@ -187,12 +187,12 @@ lakkia = { # Lakkia - Tai-Mien; in China
 			AND = {
 				scope:culture = { has_cultural_pillar = heritage_tai }
 				OR = {
-					scope:other_culture = { has_cultural_pillar = heritage_mien }
+					scope:other_culture = { has_cultural_pillar = heritage_hmongic }
 				}
 			}
 			AND = {
 				OR = {
-					scope:culture = { has_cultural_pillar = heritage_mien }
+					scope:culture = { has_cultural_pillar = heritage_hmongic }
 				}
 				scope:other_culture = { has_cultural_pillar = heritage_tai }
 			}
@@ -458,10 +458,10 @@ dao_viet = { # Dao Viet - Mienic-Viet hybrid
 		OR = {
 			AND = {
 				scope:culture = { has_cultural_pillar = heritage_vietic }
-				scope:other_culture = { has_cultural_pillar = heritage_mien }
+				scope:other_culture = { has_cultural_pillar = heritage_hmongic }
 			}
 			AND = {
-				scope:culture = { has_cultural_pillar = heritage_mien }
+				scope:culture = { has_cultural_pillar = heritage_hmongic }
 				scope:other_culture = { has_cultural_pillar = heritage_vietic }
 			}
 		}
